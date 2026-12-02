@@ -12,7 +12,7 @@ I build AI agents, chatbots, ML models, Android apps and websites that solve rea
 - 📚 **Chat with your documents**: answers with citations to the exact page (RAG)
 - ⚙️ **Workflow automation** with n8n + AI (email, WhatsApp, Google Sheets, CRMs)
 - 📊 **Predictive ML models and dashboards** from your business data
-- 📱 **Android apps and fast, SEO-friendly websites**
+- 📱 **Mobile apps (Android & iOS) and fast, SEO-friendly websites**
 
 ## 🚀 Featured projects
 
@@ -31,6 +31,6 @@ More on my [repositories tab](https://github.com/ZeeRiz99?tab=repositories).
 
 **AI/ML:** Python · scikit-learn · XGBoost · YOLO (computer vision) · NLP · RAG · LLM APIs · AI agents  
 **Backend:** FastAPI · Node.js · SQLite / PostgreSQL · REST APIs  
-**Android apps:** Kotlin (Jetpack Compose) · Flutter · React Native (Expo)  
+**Mobile apps:** Kotlin (Jetpack Compose) · Flutter · React Native (Expo)  
 **Websites:** Next.js · TypeScript · Tailwind CSS  
 **Automation:** n8n · WhatsApp Cloud API · webhooks
