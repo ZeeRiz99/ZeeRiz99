@@ -31,6 +31,6 @@ More on my [repositories tab](https://github.com/ZeeRiz99?tab=repositories).
 
 **AI/ML:** Python · scikit-learn · XGBoost · YOLO (computer vision) · NLP · RAG · LLM APIs · AI agents  
 **Backend:** FastAPI · Node.js · SQLite / PostgreSQL · REST APIs  
-**Android apps:** Kotlin (Jetpack Compose) · React Native (Expo)  
+**Android apps:** Kotlin (Jetpack Compose) · Flutter · React Native (Expo)  
 **Websites:** Next.js · TypeScript · Tailwind CSS  
 **Automation:** n8n · WhatsApp Cloud API · webhooks
